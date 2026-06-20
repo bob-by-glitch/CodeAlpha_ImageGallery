@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="gallery.css" />
+</head>
+<body>
+  <header>
+    <h1>Image Gallery</h1>
+  </header>
+
+  <main>
+    <section class="gallery-section">
+      <div class="gallery-controls">
+        <div class="filter-buttons">
+          <button data-filter="all" class="active">All</button>
+          <button data-filter="nature">Nature</button>
+          <button data-filter="city">City</button>
+          <button data-filter="people">People</button>
+        </div>
+        <div class="effect-buttons">
+          <button data-effect="none" class="active">Normal</button>
+          <button data-effect="grayscale">Grayscale</button>
+          <button data-effect="sepia">Sepia</button>
+        </div>
+      </div>
+
+      <div class="gallery" id="gallery"></div>
+
+      <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button class="close" aria-label="Close">×</button>
+        <button class="prev" aria-label="Previous">‹</button>
+        <div class="lightbox-content">
+          <img src="" alt="" />
+          <div class="caption"></div>
+        </div>
+        <button class="next" aria-label="Next">›</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="gallery.js"></script>
+</body>
+</html>

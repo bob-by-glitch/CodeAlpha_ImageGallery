@@ -1,0 +1,24 @@
+.gallery-controls{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}
+.filter-buttons button,.effect-buttons button{border:1px solid #e6e9ef;background:#fff;padding:.4rem .6rem;border-radius:6px;cursor:pointer;margin-right:.4rem}
+.filter-buttons button.active,.effect-buttons button.active{background:var(--accent);color:#fff;border-color:transparent}
+.gallery-heading{align-self:center;text-align:center;width:100%;margin:0 auto 1rem}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.gallery .item{position:relative;overflow:hidden;border-radius:8px;cursor:pointer}
+.gallery img{width:100%;height:140px;object-fit:cover;display:block;transition:transform .35s ease,filter .25s ease}
+.gallery .item:hover img{transform:scale(1.06)}
+
+.lightbox{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);z-index:40;visibility:hidden;opacity:0;transition:opacity .2s}
+.lightbox[aria-hidden="false"]{visibility:visible;opacity:1}
+.lightbox-content{max-width:90%;max-height:80%;display:flex;flex-direction:column;align-items:center}
+.lightbox img{max-width:90vw;max-height:70vh;border-radius:6px}
+.lightbox .caption{color:#fff;margin-top:.5rem}
+.lightbox .close,.lightbox .prev,.lightbox .next{position:absolute;background:transparent;border:0;color:#fff;font-size:2rem;padding:.4rem;cursor:pointer}
+.lightbox .close{right:16px;top:16px}
+.lightbox .prev{left:12px}
+.lightbox .next{right:12px}
+
+@media (max-width:600px){
+  .gallery img{height:110px}
+  .lightbox img{max-height:60vh}
+}
